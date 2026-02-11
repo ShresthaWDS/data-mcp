@@ -1,0 +1,5 @@
+[
+  { "employeeId":"E001","name": "ankita","total": 24, "used": 8, "remaining": 16 },
+  {"employeeId":"E002","name": "shubhendu", "total": 24, "used": 12, "remaining": 12 },
+  { "employeeId":"E003","name": "shrestha","total": 24, "used": 0, "remaining": 24 }
+]
